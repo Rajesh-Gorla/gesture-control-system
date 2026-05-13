@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gesture Control Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js"></script>
+<img src="/video" alt="Webcam Feed">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<nav class="navbar">
+  <div class="logo">🖐 Gesture Control</div>
+  <div class="tagline">Real-Time Human–Computer Interaction</div>
+</nav>
+
+<!-- Main Layout -->
+<div class="dashboard">
+
+  <!-- Left Panel -->
+  <section class="panel left">
+
+    <div class="card status-card">
+      <h4>System Status</h4>
+      <p id="connection" class="status-text">🟡 Connecting...</p>
+    </div>
+
+    <div class="card metric-card">
+      <h4>Detected Gesture</h4>
+      <p id="gesture" class="metric">---</p>
+    </div>
+
+    <div class="card metric-card">
+      <h4>Last Action</h4>
+      <p id="action" class="metric">---</p>
+    </div>
+
+  </section>
+
+  <!-- Center Webcam -->
+  <section class="panel center">
+    <div class="card video-card">
+      <h4>Live Camera Feed</h4>
+      <img src="/video" alt="Webcam Feed">
+    </div>
+  </section>
+
+  <!-- Right Panel -->
+  <section class="panel right">
+    <div class="card table-card">
+      <h4>Gesture → Action Mapping</h4>
+      <table>
+        <tr><th>Gesture</th><th>Action</th></tr>
+        <tr><td>OPEN PALM</td><td>Show Desktop</td></tr>
+        <tr><td>FIST</td><td>Lock Screen</td></tr>
+        <tr><td>ONE</td><td>Volume Up</td></tr>
+        <tr><td>TWO</td><td>Volume Down</td></tr>
+        <tr><td>THREE</td><td>Open Explorer</td></tr>
+        <tr><td>FOUR</td><td>Task Manager</td></tr>
+        
+      </table>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Gesture Control System | Powered by Flask & MediaPipe</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
